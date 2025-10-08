@@ -1,35 +1,35 @@
-# Acervo - Frontend Skeleton (React)
+# 🎨 Arte Digital Floripa  
+**Um acervo digital desenvolvido em parceria com a Fundação Cultural de Florianópolis Franklin Cascaes**
 
-This repository is a lightweight React frontend skeleton prepared for the Acervo project (Fundação Franklin Cascaes collaboration). It includes:
-- Landing, Search (bar + results) and Explore (grid/list) components
-- Design tokens (classic institutional theme)
-- Storybook stories (initial)
-- A unit test and ESLint + Prettier configuration
+---
 
-## Requirements
-- Node.js 16+ and npm
-- Recommended: VS Code
+## 📖 Sobre o Projeto
 
-## Quick start
-```bash
-# install dependencies
-npm install
+O **Arte Digital Floripa** é uma iniciativa voltada à preservação e divulgação do patrimônio artístico e cultural de **Florianópolis (SC)** por meio de uma plataforma digital acessível.  
+O projeto tem como propósito reunir, organizar e disponibilizar obras, registros e informações sobre artistas e manifestações culturais da cidade, promovendo a valorização da memória local e o acesso à arte.
 
-# run development server
-npm start
+Desenvolvido com foco educacional e social, o acervo digital busca conectar a comunidade à arte de forma interativa, contribuindo para o fortalecimento da identidade cultural da capital catarinense.
 
-# run Storybook
-npm run storybook
+---
 
-# run tests
-npm test
+## 🏛️ Parceria Institucional
 
-# run linter
-npm run lint
-```
+O projeto é realizado em colaboração com a **Fundação Cultural de Florianópolis Franklin Cascaes**, órgão responsável por preservar, incentivar e difundir a produção cultural do município.
 
-## Notes
-- Images for artworks are placeholders (add your own under `src/assets/images/`).
-- Storybook is configured with initial stories; run `npm run storybook` after installing dev dependencies.
+---
 
-Enjoy! — Jordana & team
+## 💻 Tecnologias Utilizadas
+
+- **React.js** – Framework JavaScript para construção da interface  
+- **Node.js** – Ambiente de execução  
+- **HTML5 e CSS3** – Estrutura e estilo da aplicação  
+- **JavaScript (ES6+)** – Lógica e interatividade  
+- **Git e GitHub** – Controle de versão e hospedagem do código  
+
+---
+
+## ⚙️ Como Executar Localmente
+
+1. **Clone o repositório**
+   ```bash
+   git clone https://github.com/seu-usuario/arte-digital-floripa.git
